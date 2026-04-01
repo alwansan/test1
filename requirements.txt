@@ -1,8 +1,6 @@
 flet
 flet-flashlight
 flet-permission-handler
-flashlight
-flask
 yt-dlp
 requests
 urllib3
