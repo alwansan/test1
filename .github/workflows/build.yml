@@ -56,10 +56,13 @@ jobs:
           key: ${{ runner.os }}-flet
           restore-keys: |
             ${{ runner.os }}-flet
-
+            
+      - name: Accept Android licenses
+        run: yes | flutter doctor --android-licenses
+        
       # بناء APK
       - name: Build APK
-        run: yes | flet build apk --verbose
+        run: yes | flet build apk --exclude-packages sanic,httptools --verbose
 
       # رفع الملف
       - name: Upload APK
